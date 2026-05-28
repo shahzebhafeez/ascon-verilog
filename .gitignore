@@ -1,0 +1,37 @@
+# Quartus Prime build and database directories
+db/
+incremental_db/
+output_files/
+simulation/
+hc_output/
+greybox_tmp/
+
+# User workspace settings
+*.qws
+*.qdf
+*.qsf.bak
+*.qpf.bak
+
+# Compile and verification logs
+*.rpt
+*.chg
+*.htm
+*.summary
+*.jdi
+*.pin
+*.pof
+*.sof
+*.done
+*.qws
+
+# ModelSim files
+transcript
+work/
+vsim.wlf
+*.wlf
+*.vstf
+*.mpf
+
+# Temp files
+*.bak
+*~
